@@ -1,6 +1,6 @@
 {
-  "version": "2.0.0-rc9",
-  "notes": "서버(병원 PC) 꺼짐 시 로그인 화면으로 안내 + 자동 로그인 체크 시 아이디·비번 자동 입력. 로그아웃 시 오프라인 배너 잔존 문제 수정.",
-  "package_url": "https://github.com/hu28035036-ux/inventory-management-updates/releases/download/v2.0.0-rc9/agent-package-v2.0.0-rc9.json",
-  "signature": "Ggo1CQS8XHN6FbriIJJFLBKd7cFpwIrIHkSFVr56I8SAlGUMthifQ9XtWj4iMQPgFqPAgNPuMtXT5R3M1vuAFkVvIpbWv4zx1891T9DhAhBvDUjTxblUBlLJ9tplrgXyQb7EeUtRkCSv/pVpC4YQsCO0FN6tdPNVpA2qkFZroCDnshZmhniYjfA9/NSgphvCWLO053Khd74hKcT1KwH6jW/BjqePNccfK6kZss23Din5DhuFaRv9t2VkyanAwpKkVCXNorWUh10j51aLcIkLh32ZBJtooFrj71ALf23lcVZDImx9EVMEuz0LPVwEfPKnTb14d3sak1B53jx+8boEcA=="
+  "version": "2.0.0-rc12",
+  "notes": "관리자 비밀번호 변경 기능 추가(관리자 콘솔 → 현재 비밀번호 확인 후 변경). 이전엔 최초 설정만 있고 변경 수단이 없었음.",
+  "package_url": "https://github.com/hu28035036-ux/inventory-management-updates/releases/download/v2.0.0-rc12/agent-package-v2.0.0-rc12.json",
+  "signature": "fBuic2jhX/p1Pnpbt/ofqnm+3m4NkIhB6MaPFLfakoXqxt5I2ofTkD0lK3bZRuPrQ7RmmdsndpVBmbx1Zp7nxSx9ZXtr1BHymOgx9mYjzj2w01fpNceiOwVB0EzvkpRe5CqlQsoa3QT+jgGR6FZTp17hOzYXMPFvxs92S58k3uKWwV4e1TkF4MX5ju3xJDN2fgrDp3cDSlLK6bZ+LlI5Ih6wHVWXFUZY+LJpCndaGYfT9ZRQxtqIpxfjZW9+FCC6+28B1NPI3ryuXDupV2CFxlzQm9hun96PIygihF2fatinmUN8ylNArneJWh1ipVV+Mu4FEjvRjCZ68ldxhGcIew=="
 }
