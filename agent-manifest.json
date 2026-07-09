@@ -1,6 +1,6 @@
 {
-  "version": "2.0.0-rc6",
-  "notes": "자가 업데이트 라이브 검증 — 관리자 [지금 적용] → 다운로드·서명검증·교체 → 자동 재시작.",
-  "package_url": "https://github.com/hu28035036-ux/inventory-management-updates/releases/download/v2.0.0-rc6/agent-package-v2.0.0-rc6.json",
-  "signature": "Ol5gFDdfQjjoKpR+ITNV2SeXJ3Srfe4AWJs1iw5VX7Y2+SOK+ABL3zop74nH6BXdB4Ps9R0omuxTIIJDe+p9ekgjjrP0dXM3/xRh2zr9mDdeuyuh5PB1BFviF/ru1eEuivlfzSjLd33bTnlO0Aq2+/xJOL3ib7iwvSlp7uSHPuON4tYwBKZskTh3Q5TAJ8cHO2ILPV+KxQwmR7nW4EyDVK2SwKIauIiFm+L+ogQTANiQ9/U2V8FVhnuAT+UyxqAtI/XwhuWnOT041W/znsLEYu7OFfo7Z/D2PilMSJ03F25rrSIut0XFYD4+xFR3Qxu0XxLC9nAoWo835Jnnr87Fow=="
+  "version": "2.0.0-rc9",
+  "notes": "서버(병원 PC) 꺼짐 시 로그인 화면으로 안내 + 자동 로그인 체크 시 아이디·비번 자동 입력. 로그아웃 시 오프라인 배너 잔존 문제 수정.",
+  "package_url": "https://github.com/hu28035036-ux/inventory-management-updates/releases/download/v2.0.0-rc9/agent-package-v2.0.0-rc9.json",
+  "signature": "Ggo1CQS8XHN6FbriIJJFLBKd7cFpwIrIHkSFVr56I8SAlGUMthifQ9XtWj4iMQPgFqPAgNPuMtXT5R3M1vuAFkVvIpbWv4zx1891T9DhAhBvDUjTxblUBlLJ9tplrgXyQb7EeUtRkCSv/pVpC4YQsCO0FN6tdPNVpA2qkFZroCDnshZmhniYjfA9/NSgphvCWLO053Khd74hKcT1KwH6jW/BjqePNccfK6kZss23Din5DhuFaRv9t2VkyanAwpKkVCXNorWUh10j51aLcIkLh32ZBJtooFrj71ALf23lcVZDImx9EVMEuz0LPVwEfPKnTb14d3sak1B53jx+8boEcA=="
 }
