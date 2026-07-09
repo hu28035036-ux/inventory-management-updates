@@ -1,6 +1,6 @@
 {
-  "version": "2.0.0-rc5",
-  "notes": "v2.0 하이브리드(dev·미출시): 관리자 [지금 적용] — 서명 검증된 업데이트 패키지를 받아 교체·자동 재시작(watchdog). 이전 rc4 = [업데이트 확인].",
-  "package_url": "https://github.com/hu28035036-ux/inventory-management-updates/releases/download/v2.0.0-rc5/agent-package-v2.0.0-rc5.json",
-  "signature": "Z6QSh4dUJeUIf1MV93gkePQO5XahVTR5lunlniAELaB9HHSoWRB67uhRsny4v+zcMcq7Mqx0ARkR0N9jYXSHj+GF7ae6iKPNWCGnF8Zsxisfs37JhNKmo8xfiV3VBudoEw7pTPv2JnfI0sYNfmvyvKeXuqpq5c3+kC7/6XWtK3/+scRud7dZeCA2dT9UGPfd0HngaHh4NZ45IwD3sE/tyLxolXvUI5xlSm+jNsx98T+AzI0t+W7+cgRFXDAo8o7rOVkuczcJFjlYorcb0OqxM8fsskEZzC977QwsZha52rddF8ZLeeWtZSPH9cHSr8njBRqwp/osnvmV35wElZaN+g=="
+  "version": "2.0.0-rc6",
+  "notes": "자가 업데이트 라이브 검증 — 관리자 [지금 적용] → 다운로드·서명검증·교체 → 자동 재시작.",
+  "package_url": "https://github.com/hu28035036-ux/inventory-management-updates/releases/download/v2.0.0-rc6/agent-package-v2.0.0-rc6.json",
+  "signature": "Ol5gFDdfQjjoKpR+ITNV2SeXJ3Srfe4AWJs1iw5VX7Y2+SOK+ABL3zop74nH6BXdB4Ps9R0omuxTIIJDe+p9ekgjjrP0dXM3/xRh2zr9mDdeuyuh5PB1BFviF/ru1eEuivlfzSjLd33bTnlO0Aq2+/xJOL3ib7iwvSlp7uSHPuON4tYwBKZskTh3Q5TAJ8cHO2ILPV+KxQwmR7nW4EyDVK2SwKIauIiFm+L+ogQTANiQ9/U2V8FVhnuAT+UyxqAtI/XwhuWnOT041W/znsLEYu7OFfo7Z/D2PilMSJ03F25rrSIut0XFYD4+xFR3Qxu0XxLC9nAoWo835Jnnr87Fow=="
 }
