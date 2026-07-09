@@ -1,6 +1,6 @@
 {
-  "version": "2.0.0-rc12",
-  "notes": "관리자 비밀번호 변경 기능 추가(관리자 콘솔 → 현재 비밀번호 확인 후 변경). 이전엔 최초 설정만 있고 변경 수단이 없었음.",
-  "package_url": "https://github.com/hu28035036-ux/inventory-management-updates/releases/download/v2.0.0-rc12/agent-package-v2.0.0-rc12.json",
-  "signature": "fBuic2jhX/p1Pnpbt/ofqnm+3m4NkIhB6MaPFLfakoXqxt5I2ofTkD0lK3bZRuPrQ7RmmdsndpVBmbx1Zp7nxSx9ZXtr1BHymOgx9mYjzj2w01fpNceiOwVB0EzvkpRe5CqlQsoa3QT+jgGR6FZTp17hOzYXMPFvxs92S58k3uKWwV4e1TkF4MX5ju3xJDN2fgrDp3cDSlLK6bZ+LlI5Ih6wHVWXFUZY+LJpCndaGYfT9ZRQxtqIpxfjZW9+FCC6+28B1NPI3ryuXDupV2CFxlzQm9hun96PIygihF2fatinmUN8ylNArneJWh1ipVV+Mu4FEjvRjCZ68ldxhGcIew=="
+  "version": "2.0.0-rc13",
+  "notes": "치명 버그 수정: 신규 설치 에이전트가 hospitals 행을 안 만들어 관리자 비밀번호 최초 설정이 실패(null token)하던 문제 → 에이전트 부팅 시 병원 행 자동 시드. 프론트 방어 가드 추가.",
+  "package_url": "https://github.com/hu28035036-ux/inventory-management-updates/releases/download/v2.0.0-rc13/agent-package-v2.0.0-rc13.json",
+  "signature": "UUCNbmPvXdgleQQN4z8QmiVXRfE9cyHpZKwDdjr4vds4dTWmvrIyt6Scl7H5h9LNOwEIPA7g7DwOStXnUUYFkN75NWFwT6hcBgs/8zkC0glTQvEAtDr5SNTbE2Q7Ntzn/Qy+Cs7+vH2Cep2mMvKdaN/OxGWJwOpFdLOW2CFL1Q+VnrHYzob4Z/a36VT31QlSJMqlvt0sC2wzW9Tpc+E55//wMOxB3iBFPJGNy6p+OUMNxMA1g//qYWR1KWJ1rckZkANOM/7OwDonWl1zWMroUscGd2KwAOiB0ShwP467KjUucSfDFO/HI5KsmYOwmzZ7m07oSJNP1Pe7HVp4MxHJGQ=="
 }
