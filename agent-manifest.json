@@ -1,6 +1,6 @@
 {
-  "version": "2.0.0-rc13",
-  "notes": "치명 버그 수정: 신규 설치 에이전트가 hospitals 행을 안 만들어 관리자 비밀번호 최초 설정이 실패(null token)하던 문제 → 에이전트 부팅 시 병원 행 자동 시드. 프론트 방어 가드 추가.",
-  "package_url": "https://github.com/hu28035036-ux/inventory-management-updates/releases/download/v2.0.0-rc13/agent-package-v2.0.0-rc13.json",
-  "signature": "UUCNbmPvXdgleQQN4z8QmiVXRfE9cyHpZKwDdjr4vds4dTWmvrIyt6Scl7H5h9LNOwEIPA7g7DwOStXnUUYFkN75NWFwT6hcBgs/8zkC0glTQvEAtDr5SNTbE2Q7Ntzn/Qy+Cs7+vH2Cep2mMvKdaN/OxGWJwOpFdLOW2CFL1Q+VnrHYzob4Z/a36VT31QlSJMqlvt0sC2wzW9Tpc+E55//wMOxB3iBFPJGNy6p+OUMNxMA1g//qYWR1KWJ1rckZkANOM/7OwDonWl1zWMroUscGd2KwAOiB0ShwP467KjUucSfDFO/HI5KsmYOwmzZ7m07oSJNP1Pe7HVp4MxHJGQ=="
+  "version": "2.0.0-rc25",
+  "notes": "개선: 사진 업로드 한도 4MB→12MB(폰 카메라 원본 수용). 한도 초과 시 500 대신 명확한 안내(422 '사진이 너무 큽니다').",
+  "package_url": "https://github.com/hu28035036-ux/inventory-management-updates/releases/download/v2.0.0-rc25/agent-package-v2.0.0-rc25.json",
+  "signature": "jmeEOwrIqOySw8oFstrxj/8oZki+9Q1iYDpNMXH3ofb+35Hw76DYfTEmE2MvJmFwOBMv18Zi0TItjDYpHh5Ey4yrGMRT3LOShng5PpR4PBF0i23nLLxptJTHu41FGywWZ5xZB8e69sO5dl/1VwT/oY0f+SwQJVOUjh1Qh9VmJrz4EF51Mef1DnlIzQ10jgAwv/FUR8pt+NBx6tAryfSzzBElK/iEQ1MvposSMC/LY/xAAWUWDW79FB1unNak8zoviRAWW2vYg32aYsCQ8RHp8oyJ7hLuZLLdtXypIEZZs9l8wBkmPcsZpUZDp3mEUZt71WJLSaP2wQ+UEcfo98SIAw=="
 }
