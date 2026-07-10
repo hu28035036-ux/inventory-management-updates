@@ -1,6 +1,6 @@
 {
-  "version": "2.0.0-rc25",
-  "notes": "개선: 사진 업로드 한도 4MB→12MB(폰 카메라 원본 수용). 한도 초과 시 500 대신 명확한 안내(422 '사진이 너무 큽니다').",
-  "package_url": "https://github.com/hu28035036-ux/inventory-management-updates/releases/download/v2.0.0-rc25/agent-package-v2.0.0-rc25.json",
-  "signature": "jmeEOwrIqOySw8oFstrxj/8oZki+9Q1iYDpNMXH3ofb+35Hw76DYfTEmE2MvJmFwOBMv18Zi0TItjDYpHh5Ey4yrGMRT3LOShng5PpR4PBF0i23nLLxptJTHu41FGywWZ5xZB8e69sO5dl/1VwT/oY0f+SwQJVOUjh1Qh9VmJrz4EF51Mef1DnlIzQ10jgAwv/FUR8pt+NBx6tAryfSzzBElK/iEQ1MvposSMC/LY/xAAWUWDW79FB1unNak8zoviRAWW2vYg32aYsCQ8RHp8oyJ7hLuZLLdtXypIEZZs9l8wBkmPcsZpUZDp3mEUZt71WJLSaP2wQ+UEcfo98SIAw=="
+  "version": "2.0.0-rc26",
+  "notes": "기능: 발주 탭 신설(PC 전용) — 주문 필요 물품 자동 목록 + 품목 체크 선택 + 발주서 클립보드 복사(카카오톡 붙여넣기) + 발주 이력 저장.",
+  "package_url": "https://github.com/hu28035036-ux/inventory-management-updates/releases/download/v2.0.0-rc26/agent-package-v2.0.0-rc26.json",
+  "signature": "VulQdwgxhA9lxu9+TEVVLKRxqVPZWD0bncOUFbl8TshM7TSU/4X8aNh+0/SZzTapB7Omngw2SyHCvBdS88shXlVPD722tt3O9H9YYaXPB+xOBoLgQ4fjRZCgqvmYS8tAP8YvHbOZ1feF6mMrHfy4aNVe3FOg7Tsf1jKlA7dMqjOBeHjcsiHeXJpIeFXiVI8F+8v7kEhZ+2AqB93g+tu3T5Qu/Qld5r0iGC4YKf9hbuSbTOxr/BeWUURKf2XIA5tcA3tv/SdrJuTTGl5IJI73uM1o6EvUMlhkG2RlCoWj8prhnkSg6/ZAEDfoAn+h7AaQZDH6alsS6thwRenC2FKNoA=="
 }
