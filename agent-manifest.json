@@ -1,6 +1,6 @@
 {
-  "version": "2.0.0-rc26",
-  "notes": "기능: 발주 탭 신설(PC 전용) — 주문 필요 물품 자동 목록 + 품목 체크 선택 + 발주서 클립보드 복사(카카오톡 붙여넣기) + 발주 이력 저장.",
-  "package_url": "https://github.com/hu28035036-ux/inventory-management-updates/releases/download/v2.0.0-rc26/agent-package-v2.0.0-rc26.json",
-  "signature": "VulQdwgxhA9lxu9+TEVVLKRxqVPZWD0bncOUFbl8TshM7TSU/4X8aNh+0/SZzTapB7Omngw2SyHCvBdS88shXlVPD722tt3O9H9YYaXPB+xOBoLgQ4fjRZCgqvmYS8tAP8YvHbOZ1feF6mMrHfy4aNVe3FOg7Tsf1jKlA7dMqjOBeHjcsiHeXJpIeFXiVI8F+8v7kEhZ+2AqB93g+tu3T5Qu/Qld5r0iGC4YKf9hbuSbTOxr/BeWUURKf2XIA5tcA3tv/SdrJuTTGl5IJI73uM1o6EvUMlhkG2RlCoWj8prhnkSg6/ZAEDfoAn+h7AaQZDH6alsS6thwRenC2FKNoA=="
+  "version": "2.0.0-rc29",
+  "notes": "기능: 발주서 엑셀(.xlsx) 다운로드 — 발주 이력 펼침 [엑셀 다운로드] 버튼(병원명·날짜·메모 + 품목 스냅샷).",
+  "package_url": "https://github.com/hu28035036-ux/inventory-management-updates/releases/download/v2.0.0-rc29/agent-package-v2.0.0-rc29.json",
+  "signature": "LRmc8cHJJoP6vEVXknPI8+Tk4kaFd3adp+OkfPcFsbrOuMbAQsxJCEIYSCJZ1MNjApht0c9SJWVWYRX0VbZ8ubbWTV+kn2NB9/1mHjCpUDsth1FxP+p27+JivHSRghF9BZyXgEhG87N49SaQDA+N1bQv3xxvd2vr8eFRNbFleYrId0lszL/0cuIQni5UBkj8c1DUZ/4IhYSOjfc/ebgXSNXeEw9kRaE+YTInzV4AH1FHknegNGurT4zFowS+rS6eULdCg9w6evW9jkCqzdhbT8gyReDVx23LLPvexNhEpBvimSoA9xqr1V37a8P/pvf+qx2ntUc+D5yA77qa4oHsIQ=="
 }
